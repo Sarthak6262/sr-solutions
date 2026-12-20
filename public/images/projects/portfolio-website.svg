@@ -1,0 +1,31 @@
+<svg width="1200" height="750" viewBox="0 0 1200 750" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="750" fill="#F8FAFC"/>
+  <defs>
+    <pattern id="gl5" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#E2E8F0" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glowL5" cx="0.25" cy="0.25" r="0.65">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#F8FAFC" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="750" fill="url(#gl5)"/>
+  <rect width="1200" height="750" fill="url(#glowL5)"/>
+  <!-- Editorial light design system canvas -->
+  <rect x="110" y="80" width="980" height="590" rx="18" fill="#FFFFFF" stroke="#E4E7EC" stroke-width="2"/>
+  <rect x="160" y="135" width="200" height="14" rx="7" fill="#2563EB"/>
+  <rect x="160" y="175" width="600" height="46" rx="6" fill="#101828"/>
+  <rect x="160" y="236" width="440" height="46" rx="6" fill="#7C3AED"/>
+  <rect x="850" y="160" width="180" height="120" rx="14" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="2"/>
+  <circle cx="940" cy="220" r="32" fill="#7C3AED" fill-opacity="0.2" stroke="#7C3AED"/>
+  <!-- Masonry case cards -->
+  <rect x="160" y="330" width="420" height="290" rx="14" fill="#F8FAFC" stroke="#E4E7EC"/>
+  <rect x="190" y="360" width="360" height="170" rx="10" fill="#EFF6FF" stroke="#BFDBFE"/>
+  <rect x="190" y="555" width="220" height="16" rx="4" fill="#101828"/>
+  <rect x="190" y="582" width="140" height="10" rx="3" fill="#2563EB"/>
+
+  <rect x="610" y="330" width="420" height="290" rx="14" fill="#F8FAFC" stroke="#E4E7EC"/>
+  <rect x="640" y="360" width="360" height="170" rx="10" fill="#ECFEFF" stroke="#A5F3FC"/>
+  <rect x="640" y="555" width="240" height="16" rx="4" fill="#101828"/>
+  <rect x="640" y="582" width="160" height="10" rx="3" fill="#06B6D4"/>
+</svg>

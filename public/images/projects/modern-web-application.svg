@@ -1,0 +1,34 @@
+<svg width="1200" height="750" viewBox="0 0 1200 750" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="750" fill="#F5F3FF"/>
+  <defs>
+    <pattern id="gl4" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#EDE9FE" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="750" fill="url(#gl4)"/>
+  <!-- Multi-tenant SaaS workspace -->
+  <rect x="100" y="90" width="1000" height="570" rx="18" fill="#FFFFFF" stroke="#E4E7EC" stroke-width="2"/>
+  <rect x="135" y="128" width="930" height="54" rx="10" fill="#F8FAFC" stroke="#E4E7EC"/>
+  <circle cx="170" cy="155" r="12" fill="#2563EB"/>
+  <rect x="198" y="147" width="180" height="16" rx="4" fill="#101828"/>
+  <rect x="930" y="139" width="110" height="32" rx="8" fill="#7C3AED"/>
+  <!-- Kanban / Workspace Columns -->
+  <rect x="135" y="212" width="292" height="412" rx="12" fill="#F8FAFC" stroke="#E4E7EC"/>
+  <rect x="159" y="236" width="120" height="12" rx="4" fill="#2563EB"/>
+  <rect x="159" y="270" width="244" height="96" rx="10" fill="#FFFFFF" stroke="#E4E7EC"/>
+  <rect x="159" y="382" width="244" height="96" rx="10" fill="#FFFFFF" stroke="#E4E7EC"/>
+  <rect x="159" y="494" width="244" height="96" rx="10" fill="#FFFFFF" stroke="#E4E7EC"/>
+
+  <rect x="454" y="212" width="292" height="412" rx="12" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.5"/>
+  <rect x="478" y="236" width="140" height="12" rx="4" fill="#101828"/>
+  <rect x="478" y="270" width="244" height="118" rx="10" fill="#FFFFFF" stroke="#2563EB"/>
+  <rect x="498" y="294" width="160" height="14" rx="4" fill="#101828"/>
+  <rect x="498" y="322" width="110" height="10" rx="3" fill="#2563EB"/>
+  <rect x="498" y="348" width="200" height="16" rx="6" fill="#EDE9FE"/>
+  <rect x="478" y="406" width="244" height="96" rx="10" fill="#FFFFFF" stroke="#E4E7EC"/>
+
+  <rect x="773" y="212" width="292" height="412" rx="12" fill="#F8FAFC" stroke="#E4E7EC"/>
+  <rect x="797" y="236" width="120" height="12" rx="4" fill="#06B6D4"/>
+  <rect x="797" y="270" width="244" height="96" rx="10" fill="#FFFFFF" stroke="#E4E7EC"/>
+  <rect x="797" y="382" width="244" height="140" rx="10" fill="#FFFFFF" stroke="#E4E7EC"/>
+</svg>

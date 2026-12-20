@@ -1,0 +1,55 @@
+<svg width="1200" height="750" viewBox="0 0 1200 750" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="750" fill="#F1F5F9"/>
+  <defs>
+    <pattern id="gl1" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#E2E8F0" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glowL1" cx="0.78" cy="0.24" r="0.55">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#F1F5F9" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="750" fill="url(#gl1)"/>
+  <rect width="1200" height="750" fill="url(#glowL1)"/>
+  <!-- Browser frame -->
+  <rect x="90" y="75" width="1020" height="600" rx="18" fill="#FFFFFF" stroke="#E4E7EC" stroke-width="2"/>
+  <rect x="90" y="75" width="1020" height="44" rx="18" fill="#F8FAFC"/>
+  <line x1="90" y1="119" x2="1110" y2="119" stroke="#E4E7EC" stroke-width="1.5"/>
+  <circle cx="122" cy="97" r="6" fill="#CBD5E1"/>
+  <circle cx="144" cy="97" r="6" fill="#CBD5E1"/>
+  <circle cx="166" cy="97" r="6" fill="#2563EB"/>
+  <rect x="440" y="87" width="320" height="20" rx="6" fill="#FFFFFF" stroke="#E4E7EC"/>
+  <!-- Nav preview -->
+  <rect x="140" y="148" width="110" height="16" rx="4" fill="#101828"/>
+  <rect x="760" y="150" width="56" height="10" rx="3" fill="#94A3B8"/>
+  <rect x="836" y="150" width="56" height="10" rx="3" fill="#94A3B8"/>
+  <rect x="912" y="150" width="56" height="10" rx="3" fill="#94A3B8"/>
+  <rect x="988" y="142" width="78" height="26" rx="6" fill="#2563EB"/>
+  <!-- Hero block -->
+  <rect x="140" y="216" width="160" height="14" rx="7" fill="#DBEAFE"/>
+  <rect x="140" y="250" width="460" height="34" rx="6" fill="#101828"/>
+  <rect x="140" y="296" width="380" height="34" rx="6" fill="#2563EB"/>
+  <rect x="140" y="352" width="420" height="14" rx="4" fill="#667085"/>
+  <rect x="140" y="376" width="340" height="14" rx="4" fill="#94A3B8"/>
+  <rect x="140" y="420" width="160" height="42" rx="8" fill="#2563EB"/>
+  <rect x="318" y="420" width="150" height="42" rx="8" fill="#FFFFFF" stroke="#E4E7EC" stroke-width="1.5"/>
+  <!-- Right geometric showcase card -->
+  <rect x="655" y="212" width="410" height="265" rx="14" fill="#F8FAFC" stroke="#E4E7EC"/>
+  <polygon points="860,248 970,310 860,372 750,310" fill="#2563EB" fill-opacity="0.14" stroke="#2563EB" stroke-width="2"/>
+  <polygon points="860,285 970,347 860,409 750,347" fill="#7C3AED" fill-opacity="0.12" stroke="#7C3AED" stroke-width="1.75"/>
+  <!-- Bottom 3 feature tiles -->
+  <rect x="140" y="516" width="292" height="120" rx="12" fill="#F8FAFC" stroke="#E4E7EC"/>
+  <rect x="164" y="542" width="32" height="32" rx="8" fill="#DBEAFE"/>
+  <rect x="164" y="590" width="160" height="12" rx="4" fill="#101828"/>
+  <rect x="164" y="610" width="220" height="9" rx="3" fill="#667085"/>
+
+  <rect x="454" y="516" width="292" height="120" rx="12" fill="#F8FAFC" stroke="#E4E7EC"/>
+  <rect x="478" y="542" width="32" height="32" rx="8" fill="#EDE9FE"/>
+  <rect x="478" y="590" width="180" height="12" rx="4" fill="#101828"/>
+  <rect x="478" y="610" width="210" height="9" rx="3" fill="#667085"/>
+
+  <rect x="768" y="516" width="297" height="120" rx="12" fill="#F8FAFC" stroke="#E4E7EC"/>
+  <rect x="792" y="542" width="32" height="32" rx="8" fill="#CFFAFE"/>
+  <rect x="792" y="590" width="170" height="12" rx="4" fill="#101828"/>
+  <rect x="792" y="610" width="215" height="9" rx="3" fill="#667085"/>
+</svg>

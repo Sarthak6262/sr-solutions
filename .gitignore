@@ -32,6 +32,18 @@ yarn-error.log*
 
 # env files (can opt-in for committing if needed)
 .env*
+!.env.example
+
+# embarko local CLI credentials
+.embarko/
+
+# local runtime data & uploads
+/data/
+/public/uploads/
+
+# OS & logs
+Thumbs.db
+*.log
 
 # vercel
 .vercel

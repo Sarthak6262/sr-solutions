@@ -1,0 +1,8 @@
+<svg width="320" height="64" viewBox="0 0 320 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="8" y="8" width="48" height="48" rx="11" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1.5"/>
+  <path d="M31 18H22.5L18.5 22V28.5L22.5 32.5H29.5L31 34V39.5L27.5 43H19" stroke="#101828" stroke-width="3.2" stroke-linecap="square" stroke-linejoin="miter"/>
+  <path d="M35 44V18H43.5L47 21.5V29L43.5 32.5H35.5M40.5 32.5L47.5 44" stroke="#2563EB" stroke-width="3.2" stroke-linecap="square" stroke-linejoin="miter"/>
+  <rect x="29.5" y="16" width="4" height="4" rx="1" fill="#7C3AED"/>
+  <text x="72" y="34" fill="#101828" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="22" font-weight="800" letter-spacing="0.02em">SR <tspan fill="#2563EB">SOLUTIONS</tspan></text>
+  <text x="73" y="49" fill="#667085" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="10" font-weight="600" letter-spacing="0.24em">DIGITAL ENGINEERING</text>
+</svg>

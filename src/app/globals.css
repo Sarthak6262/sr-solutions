@@ -1,26 +1,359 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --bg-primary: #f8fafc;
+  --bg-secondary: #ffffff;
+  --brand-blue: #2563eb;
+  --accent-violet: #7c3aed;
+  --highlight-cyan: #06b6d4;
+  --cta-orange: #f97316;
+  --text-primary: #101828;
+  --text-secondary: #667085;
+  --border-light: #e4e7ec;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-background: var(--bg-primary);
+  --color-surface: var(--bg-secondary);
+  --color-foreground: var(--text-primary);
+  --color-electric: var(--brand-blue);
+  --color-violet: var(--accent-violet);
+  --color-cyan: var(--highlight-cyan);
+  --color-orange: var(--cta-orange);
+  --color-muted: var(--text-secondary);
+  --color-border-light: var(--border-light);
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, SFMono-Regular, monospace;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
+  background-color: #f8fafc;
+  color: #101828;
+  overflow-x: hidden;
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f8fafc;
+  color: #101828;
+  font-family: var(--font-sans);
+  line-height: 1.6;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.font-display {
+  font-family: var(--font-display);
+  letter-spacing: -0.025em;
+}
+
+.font-mono {
+  font-family: var(--font-mono);
+}
+
+/* Subtle light architectural grid */
+.bg-tech-grid {
+  background-image:
+    linear-gradient(to right, rgba(228, 231, 236, 0.7) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(228, 231, 236, 0.7) 1px, transparent 1px);
+  background-size: 44px 44px;
+}
+
+.bg-tech-grid-animated {
+  background-image:
+    linear-gradient(to right, rgba(37, 99, 235, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(37, 99, 235, 0.06) 1px, transparent 1px);
+  background-size: 44px 44px;
+  animation: grid-drift 32s linear infinite;
+}
+
+@keyframes grid-drift {
+  0% {
+    background-position: 0 0;
+  }
+  100% {
+    background-position: 44px 44px;
+  }
+}
+
+/* Hero Staggered Entrance Animations */
+@keyframes hero-fade-up {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+    filter: blur(4px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+    filter: blur(0);
+  }
+}
+
+@keyframes hero-card-in {
+  0% {
+    opacity: 0;
+    transform: translateY(24px) scale(0.97);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes float-slow {
+  0%,
+  100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-8px) rotate(0.8deg);
+  }
+}
+
+@keyframes float-badge {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+@keyframes float-badge-delayed {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(6px);
+  }
+}
+
+@keyframes pulse-ring {
+  0% {
+    transform: scale(0.92);
+    opacity: 0.75;
+  }
+  70% {
+    transform: scale(1.45);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1.45);
+    opacity: 0;
+  }
+}
+
+@keyframes progress-slide {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(250%);
+  }
+}
+
+.hero-enter {
+  animation: hero-fade-up 650ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.hero-enter-1 {
+  animation: hero-fade-up 650ms cubic-bezier(0.22, 1, 0.36, 1) 80ms both;
+}
+
+.hero-enter-2 {
+  animation: hero-fade-up 650ms cubic-bezier(0.22, 1, 0.36, 1) 160ms both;
+}
+
+.hero-enter-3 {
+  animation: hero-fade-up 650ms cubic-bezier(0.22, 1, 0.36, 1) 240ms both;
+}
+
+.hero-enter-4 {
+  animation: hero-fade-up 650ms cubic-bezier(0.22, 1, 0.36, 1) 320ms both;
+}
+
+.hero-card-enter {
+  animation: hero-card-in 750ms cubic-bezier(0.22, 1, 0.36, 1) 180ms both;
+}
+
+.animate-float-slow {
+  animation: float-slow 6.5s ease-in-out infinite;
+}
+
+.animate-float-badge {
+  animation: float-badge 4.8s ease-in-out infinite;
+}
+
+.animate-float-badge-delayed {
+  animation: float-badge-delayed 5.4s ease-in-out infinite;
+}
+
+.animate-pulse-ring {
+  animation: pulse-ring 2.6s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+
+.animate-progress-slide {
+  animation: progress-slide 3s ease-in-out infinite;
+}
+
+/* Primary Electric Blue -> Vibrant Violet Gradient CTA with subtle sheen */
+.btn-brand-gradient {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, #2563eb 0%, #7c3aed 100%);
+  color: #ffffff;
+  box-shadow: 0 10px 24px -6px rgba(37, 99, 235, 0.38);
+  transition:
+    filter 240ms cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 240ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 240ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.btn-brand-gradient::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    110deg,
+    transparent 25%,
+    rgba(255, 255, 255, 0.22) 50%,
+    transparent 75%
+  );
+  transform: translateX(-110%);
+  transition: transform 650ms cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: none;
+}
+
+.btn-brand-gradient:hover:not(:disabled) {
+  filter: brightness(1.06);
+  box-shadow: 0 16px 30px -6px rgba(124, 58, 237, 0.45);
+  transform: translateY(-2px);
+}
+
+.btn-brand-gradient:hover:not(:disabled)::after {
+  transform: translateX(110%);
+}
+
+.btn-brand-gradient:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+/* Solid Electric Blue Button */
+.btn-electric {
+  background-color: #2563eb;
+  color: #ffffff;
+  box-shadow: 0 8px 20px -6px rgba(37, 99, 235, 0.4);
+  transition:
+    background-color 220ms cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 220ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 220ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.btn-electric:hover:not(:disabled) {
+  background-color: #1d4ed8;
+  box-shadow: 0 14px 26px -6px rgba(37, 99, 235, 0.5);
+  transform: translateY(-2px);
+}
+
+.btn-electric:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+/* Vibrant Orange High-Contrast CTA */
+.btn-orange {
+  background-color: #f97316;
+  color: #ffffff;
+  box-shadow: 0 10px 24px -6px rgba(249, 115, 22, 0.45);
+  transition:
+    background-color 220ms cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 220ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 220ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.btn-orange:hover:not(:disabled) {
+  background-color: #ea580c;
+  box-shadow: 0 14px 28px -6px rgba(249, 115, 22, 0.55);
+  transform: translateY(-2px);
+}
+
+/* Scroll reveal animations with directional variants */
+.reveal {
+  opacity: 0;
+  transition:
+    opacity 600ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 600ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal-up {
+  transform: translateY(20px);
+}
+
+.reveal-left {
+  transform: translateX(-20px);
+}
+
+.reveal-right {
+  transform: translateX(20px);
+}
+
+.reveal-scale {
+  transform: scale(0.96);
+}
+
+.reveal-visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0) scale(1);
+}
+
+/* Preserve exact logo appearance across light mode, dark mode, and browser dark extensions */
+.sr-logo-img {
+  filter: none !important;
+}
+
+.sr-logo-frame-light {
+  box-shadow: 0 2px 8px rgba(6, 17, 37, 0.14);
+}
+
+.sr-logo-frame-dark,
+html[nighteye="active"] .sr-logo-frame-light,
+html[data-darkreader-scheme="dark"] .sr-logo-frame-light,
+html.dark .sr-logo-frame-light {
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.16), 0 4px 12px rgba(0, 0, 0, 0.28);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .bg-tech-grid-animated,
+  .animate-float-slow,
+  .animate-float-badge,
+  .animate-float-badge-delayed,
+  .animate-pulse-ring,
+  .animate-progress-slide,
+  .hero-enter,
+  .hero-enter-1,
+  .hero-enter-2,
+  .hero-enter-3,
+  .hero-enter-4,
+  .hero-card-enter {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+    filter: none !important;
+  }
+  .btn-brand-gradient::after {
+    display: none;
+  }
+  .reveal {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
 }
